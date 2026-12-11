@@ -89,7 +89,7 @@
 #define COMENT_OMFEXT 0xa0
 #define COMENT_NEWOMF 0xa1
 #define COMENT_LINKPASS 0xa2
-#define COMENT_LIBMOD 0xa3 
+#define COMENT_LIBMOD 0xa3
 #define COMENT_EXESTR 0xa4
 #define COMENT_INCERR 0xa6
 #define COMENT_NOPAD 0xa7
@@ -455,7 +455,7 @@ typedef struct __libfile {
 
 typedef struct __libentry {
     UINT libfile;
-    UINT modpage; 
+    UINT modpage;
 } LIBENTRY, *PLIBENTRY, **PPLIBENTRY;
 
 typedef struct __resource {
@@ -465,7 +465,7 @@ typedef struct __resource {
  UINT length;
  unsigned short typeid;
  unsigned short id;
- unsigned short languageid; 
+ unsigned short languageid;
 } RESOURCE, *PRESOURCE;
 
 typedef struct __coffsym {
@@ -480,7 +480,7 @@ typedef struct __coffsym {
     int isComDat;
 } COFFSYM, *PCOFFSYM;
 
-typedef struct __comdatrec 
+typedef struct __comdatrec
 {
     UINT segnum;
     UINT combineType;
@@ -524,6 +524,7 @@ void *checkRealloc(void *p,size_t x);
 char *checkStrdup(const char *s);
 PSORTENTRY binarySearch(PSORTENTRY list,UINT count,char *key);
 void sortedInsert(PSORTENTRY *plist,UINT *pcount,char *key,void *object);
+char* strupr(char* s);
 #define strdup _strdup
 
 extern char case_sensitive;
